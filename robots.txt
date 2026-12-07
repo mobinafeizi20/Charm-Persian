@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /cart.html
+Disallow: /checkout.html
+Disallow: /success.html
+Disallow: /account.html
+Disallow: /db/
+
+Sitemap: https://www.charmpersian.com/sitemap.xml
